@@ -1,0 +1,155 @@
+body{
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.container{
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(172, 127, 213);
+  height: auto;
+  width: 50vw;
+  box-shadow: 5px 5px 10px rgb(172, 160, 237);
+  border: 3px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+}
+
+.header{
+  text-align: center;
+  height: 8vh;
+  font-weight: bold;
+  font-size: 1.5rem;
+  border-bottom: 3PX solid rgb(0, 0, 0);
+  border-radius: 2px;
+  margin-bottom: 10px;
+  background-color: rgb(215, 178, 249);
+}
+
+.addTask{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: auto;
+  
+}
+
+.addTask input{
+  width: 50%;
+  height: 30px;
+  border-radius: 5px;
+  border: 3px solid rgb(0, 0, 0);
+  padding-left: 10px;
+  background-color: beige;
+}
+
+.addTask button{
+  height: 36px;
+  border-radius: 5px;
+  border: 3px solid rgb(0, 0, 0);
+  padding-left: 10px;
+  background-color: beige;
+}
+
+.addTask button:hover{
+  background-color: rgb(250, 164, 243);
+  color: white;
+}
+.addTask input:focus{
+  outline: none;
+  border: 3px solid rgb(0, 0, 0);
+}
+li{
+  list-style:decimal;
+  margin:0;
+  padding: 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+  font-family: 'Courier New', Courier, monospace;
+  border: 3px solid rgb(0, 0, 0);
+
+  
+  
+
+
+
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #0b0b0b;
+}
+
+.delete-btn{
+  background-color: rgb(250, 119, 239);
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 2px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 1rem;
+} 
+.delete-btn:hover{
+  background-color: rgb(194, 84, 227);
+  color: white;
+}
+
+.complete-btn{
+  background-color: rgb(250, 119, 239);
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 2px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.complete-btn:hover{
+  background-color: rgb(194, 84, 227);
+  color: white;
+}
+ol{
+  padding: 10px;
+  list-style: square;
+  width: 70% ;
+  height: 50vh;
+  overflow-y: auto;
+  margin: 20px 100px;
+  align-items: center;
+
+
+  
+}
+
+
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* background: #f0f0f0; */
+  padding: 5px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.task-item span {
+  flex-grow: 1;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: rgb(5, 5, 5);
+}
+
+.complete-btn,
+.delete-btn {
+  margin-left: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
